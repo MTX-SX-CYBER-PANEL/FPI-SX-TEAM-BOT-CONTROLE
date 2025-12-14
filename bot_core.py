@@ -16,7 +16,7 @@ from telegram.constants import ParseMode
 # ==============================================================================
 
 # --- إعدادات البوت الأساسي ---
-TOKEN = "8293311446:AAFeyTfPiOy3-SWSjspbwtc8L7H37-b28y0"  # <-- ضع توكن البوت هنا
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "8293311446:AAFeyTfPiOy3-SWSjspbwtc8L7H37-b28y0") # <-- ضع توكن البوت هنا
 OWNER_ID = 7375963526  # <-- ضع معرف المالك الرئيسي هنا
 
 # --- معلومات البوت والروابط ---
